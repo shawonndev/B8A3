@@ -12,7 +12,7 @@ FROM
   INNER JOIN events AS e ON b.event_id = e.id
   INNER JOIN users AS u ON b.attendee_id = u.id
 ORDER BY
-  b.id ASC
+  b.id ASC;
 
 
 
@@ -23,7 +23,7 @@ where NOT EXISTS(
   select 1 from bookings as b
   where b.event_id=e.id
 )
-order by e.id asc
+order by e.id asc;
 
 
 
@@ -31,7 +31,7 @@ order by e.id asc
   -- Query 3
 select e.id as event_id, title, available_seats, price from events as e
 where e.category ='tech' and e.available_seats >0  and e.date >='2027-02-01'
-order by e.date,e.id asc
+order by e.date asc,e.id asc;
 
 
 
@@ -44,4 +44,4 @@ inner join bookings as b on e.id=b.event_id
 where b.status='confirmed'
 group by e.id
 having count(*)>2
-order by revenue desc,e.id asc
+order by revenue desc,e.id asc;
