@@ -30,7 +30,7 @@ order by e.id asc;
 
   -- Query 3
 select e.id as event_id, title, available_seats, price from events as e
-where e.category ='tech' and e.available_seats >0  and e.date >='2027-02-01'
+where e.category ='tech' and e.available_seats >0  and e.date >='2027-02-01 09:00:00+06'
 order by e.date asc,e.id asc;
 
 
@@ -39,9 +39,12 @@ order by e.date asc,e.id asc;
   -- Query 4
 select e.id as event_id,e.title, count(*) as confirmed_bookings,
   sum(b.tickets_booked) as tickets_sold , sum(b.total_price) as revenue
-   from events as e
-inner join bookings as b on e.id=b.event_id
+   from bookings as b
+inner join  events as e on e.id=b.event_id
 where b.status='confirmed'
 group by e.id
 having count(*)>2
 order by revenue desc,e.id asc;
+
+
+ 
