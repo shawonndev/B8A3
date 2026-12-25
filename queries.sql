@@ -20,7 +20,7 @@ ORDER BY
   -- Query 2
 select e.id as event_id,e.title as title,e.category as category  from events as e
 where NOT EXISTS(
-  select 1 from bookings as b
+  select * from bookings as b
   where b.event_id=e.id
 )
 order by e.id asc;
