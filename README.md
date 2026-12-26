@@ -81,7 +81,7 @@ The many-to-many attendance relationship works through the `bookings` table, whi
 
 ## ERD
 
-Add your ERD link here.
+[https://drive.google.com/file/d/15WrPj0cKl0b3hDrsOqyq04AcutbJm-ox/view?usp=sharing](https://drive.google.com/file/d/15WrPj0cKl0b3hDrsOqyq04AcutbJm-ox/view?usp=sharing)
 
 ---
 
@@ -117,4 +117,4 @@ The four queries are in `queries.sql`, in order, and each one is labelled with a
 
 ## Viva Video
 
-Add your video link here.
+[https://drive.google.com/drive/folders/1XzMSfzdJcgDmwkXxdd67-ZYk1RS6YIku?usp=drive_link](https://drive.google.com/drive/folders/1XzMSfzdJcgDmwkXxdd67-ZYk1RS6YIku?usp=drive_link)
